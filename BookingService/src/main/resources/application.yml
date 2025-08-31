@@ -1,0 +1,17 @@
+server:
+  port: 8003
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/bookingsdb?serverTimezone=Asia/Kolkata
+    username: user
+    password: password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  redis:
+    host: localhost
+    port: 6379

@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS userservice;
+CREATE DATABASE IF NOT EXISTS bookingsdb;
+CREATE DATABASE IF NOT EXISTS paymentsdb;
+
+CREATE USER IF NOT EXISTS 'user'@'%' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON userservice.* TO 'user'@'%';
+GRANT ALL PRIVILEGES ON bookingsdb.* TO 'user'@'%';
+GRANT ALL PRIVILEGES ON paymentsdb.* TO 'user'@'%';
+FLUSH PRIVILEGES;
